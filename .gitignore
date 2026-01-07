@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Editor directories
+.cursor/
+.vscode/
+.idea/
+
+# Logs
+*.log
